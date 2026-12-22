@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-dense (T4, ~10 min): Depth Anything 3 on every VERIFIED frame (namma-prep did every 3rd), scaled onto
+# Kaggle job rajkamalbhakat/namma-dense (T4, ~10 min): Depth Anything 3 on every VERIFIED frame (namma-prep did every 3rd), scaled onto
 # the SfM cameras from the neighbours' aligned depth (final/densify.py), then the real-photo viewer with ~3x more photos.
 # Outputs: /kaggle/working/dense/da3_sfm.npz (for later jobs) and /kaggle/working/viewer (download only this + the log).
 import glob, os, subprocess, sys

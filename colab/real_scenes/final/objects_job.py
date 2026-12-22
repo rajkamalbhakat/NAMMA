@@ -1,5 +1,5 @@
 import gc, glob, json, os, shutil, subprocess, sys, time
-"""Kaggle job anasrazy/namma-objects: the object layer (final/objects3d.py) on a finished run. Inputs (v3/objects_gh.py): the
+"""Kaggle job rajkamalbhakat/namma-objects: the object layer (final/objects3d.py) on a finished run. Inputs (v3/objects_gh.py): the
 dataset namma-objects-in (the run's model.ply + sparse.zip) and the run's own frames dataset (never other images); the run's level
 matrix and metres-per-unit come in JOB_CFG. Out: objects.json, splat_object.npy, objects_sheet.jpg, crops/."""
 T0 = time.time(); W = '/kaggle/temp/ob'; O = '/kaggle/working'; os.makedirs(W, exist_ok=True)

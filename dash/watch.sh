@@ -4,7 +4,7 @@
 D=~/NAMMA/dash; mkdir -p $D; cd $D
 B=https://raw.githubusercontent.com/rajkamalbhakat/NAMMA/claude/wonderful-cori-i3fn41/dash
 curl -fsSo index.html $B/index.html
-JOBS="anasrazy/namma-ibr anasrazy/namma-train anasrazy/namma-prep anasrazy/namma-resfm"
+JOBS="rajkamalbhakat/namma-ibr rajkamalbhakat/namma-train rajkamalbhakat/namma-prep rajkamalbhakat/namma-resfm"
 python3 -m http.server 8765 --bind 127.0.0.1 >/dev/null 2>&1 & SRV=$!; trap "kill $SRV" EXIT
 open http://localhost:8765 2>/dev/null; echo "dashboard: http://localhost:8765"
 while true; do

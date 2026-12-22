@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-ffgs (~10 min): feed-forward Gaussians from Depth Anything 3 on the real frames, placed with our SfM
+# Kaggle job rajkamalbhakat/namma-ffgs (~10 min): feed-forward Gaussians from Depth Anything 3 on the real frames, placed with our SfM
 # cameras (from the namma-prep cache). No per-scene training. Output: model/world.ply. Logic: final/run.py MODE=ffgs, final/ffgs.py.
 import os, subprocess
 W = '/kaggle/temp/final'; os.makedirs(W, exist_ok=True)

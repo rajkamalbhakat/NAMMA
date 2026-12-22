@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-fill (T4, ~35 min). PROOF 4, run 2. Run 1 (one pass as source, 50 cm off): the model invented a
+# Kaggle job rajkamalbhakat/namma-fill (T4, ~35 min). PROOF 4, run 2. Run 1 (one pass as source, 50 cm off): the model invented a
 # glass door, a screen and a small figure in the big hole behind the pillar. Run 2: real pixels from EVERY aligned pass first,
 # the model fills only small gaps, large unfilmed regions stay 'not filmed' (never invented), and a sweep measures holes vs
 # distance from the walked path (one pass vs all aligned passes). Logic: final/fill_holes.py. Output: /kaggle/working/fill.

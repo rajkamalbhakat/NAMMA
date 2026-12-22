@@ -1,5 +1,5 @@
 import gc, glob, json, os, shutil, subprocess, sys, time
-"""Kaggle job anasrazy/namma-freefix: FreeFix (Zhou et al., 3DV 2026, MIT, github.com/hyzhou404/FreeFix) on a finished run, with
+"""Kaggle job rajkamalbhakat/namma-freefix: FreeFix (Zhou et al., 3DV 2026, MIT, github.com/hyzhou404/FreeFix) on a finished run, with
 its SDXL backbone (stable-diffusion-xl-refiner-1.0, fits a T4; Flux does not). FreeFix's own loop (ours/refine_by_sdxl.py):
 for each view beside the path, render it, compute per-pixel certainty (Hessian of the splats, recon/refiner.py), let SDXL
 repaint only the uncertain pixels (its masked guidance pipeline), then fine-tune the splats on that view before the next one.

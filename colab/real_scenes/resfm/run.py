@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-resfm (~20 min): re-solve the cameras of the namma-prep frames with walk-order pairs only (no
+# Kaggle job rajkamalbhakat/namma-resfm (~20 min): re-solve the cameras of the namma-prep frames with walk-order pairs only (no
 # retrieval: it linked the corridor's look-alike ends), put the cached depth on the new cameras, and score every frame with the
 # real-pixel rebuild (ibr_check) so before/after is one number. New cache -> /kaggle/working/cache (same layout as namma-prep).
 import glob, os, shutil, subprocess, sys, time

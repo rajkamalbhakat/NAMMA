@@ -1,10 +1,10 @@
 """GitHub Actions side of the Qwen-Image-Edit smoke test (.github/workflows/qwen-smoke.yml, settings in v3/QWEN.json).
-run's model.ply + sparse/ (private HF results dataset) -> private Kaggle dataset namma-qwen-in -> Kaggle job anasrazy/namma-qwen
+run's model.ply + sparse/ (private HF results dataset) -> private Kaggle dataset namma-qwen-in -> Kaggle job rajkamalbhakat/namma-qwen
 (final/qwen_smoke.py, with the run's frames dataset attached) -> wait -> outputs -> hf://datasets/<user>/namma-v3-out/qwen_smoke/<time>/.
 Only one Kaggle GPU job at a time: start it when no namma-v3 run is training."""
 import glob, json, os, shutil, subprocess, sys, time
 V = os.path.dirname(os.path.abspath(__file__)); FIN = os.path.join(os.path.dirname(V), 'final')
-cfg = json.load(open(f'{V}/QWEN.json')); KU = cfg.get('kaggle_user', 'anasrazy'); KID = f'{KU}/namma-qwen'; DS = f'{KU}/namma-qwen-in'
+cfg = json.load(open(f'{V}/QWEN.json')); KU = cfg.get('kaggle_user', 'rajkamalbhakat'); KID = f'{KU}/namma-qwen'; DS = f'{KU}/namma-qwen-in'
 OUT = os.path.abspath('out'); T0 = time.time(); STAMP = time.strftime('%Y%m%d-%H%M')
 
 def say(*a): print(f'[{(time.time() - T0) / 60:5.1f} min]', *a, flush=True)

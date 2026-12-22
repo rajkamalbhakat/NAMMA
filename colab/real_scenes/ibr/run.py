@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-ibr (CPU, ~5 min, no GPU quota). Was PROOF 1 of docs/PHOTOREAL_PLAN.md; now the camera check.
+# Kaggle job rajkamalbhakat/namma-ibr (CPU, ~5 min, no GPU quota). Was PROOF 1 of docs/PHOTOREAL_PLAN.md; now the camera check.
 # Rebuild held-out real frames from their nearest real neighbours through the SfM cameras + depth (namma-prep cache), and
 # measure PSNR/SSIM against the real photos. Also renders views 30 cm off the path (magenta = never filmed from there).
 import glob, os, subprocess, sys

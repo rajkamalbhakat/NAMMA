@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-model (2x T4, ~40 min): THE 3D MODEL on cameras that agree. Every splat before was trained on camera
+# Kaggle job rajkamalbhakat/namma-model (2x T4, ~40 min): THE 3D MODEL on cameras that agree. Every splat before was trained on camera
 # positions whose walk passes disagreed (look-alike merges), which explains the fog and needles. Now:
 #   1. align the walk passes (align_passes: video bridges + whole-group check + ICP) -> group 0 = 162 frames agreeing at ~31 dB;
 #   2. group-0 data: cameras + dense depth + real colours; fused point cloud (init), floor plan + walkable grid, real-photo viewer;

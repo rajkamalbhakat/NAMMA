@@ -1,4 +1,4 @@
-"""Kaggle job anasrazy/namma-qwen: can Qwen-Image-Edit-2511 (Apache 2.0, open weights) clean our splat renders on a free T4?
+"""Kaggle job rajkamalbhakat/namma-qwen: can Qwen-Image-Edit-2511 (Apache 2.0, open weights) clean our splat renders on a free T4?
 Smoke test for the "AI fix" stage (docs/TOUR_QUALITY_RESEARCH.md section 7), on a finished run (default run 4):
   cases      2 held-out frames (never trained on: the real photo is the answer, so before/after is measured) and 3 views beside
              the filmed path (like v3_qa's row 2: no answer, judged by eye), each rendered from the run's model.ply

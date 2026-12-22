@@ -44,9 +44,9 @@ def user() -> str:
 
         api = KaggleApi()
         api.authenticate()
-        return api.get_config_value("username") or "anasrazy"
+        return api.get_config_value("username") or "rajkamalbhakat"
     except Exception:  # noqa: BLE001
-        return "anasrazy"
+        return "rajkamalbhakat"
 
 
 def kernel_id(tag: str) -> str:

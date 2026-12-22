@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-train: ~15 min per experiment. Mounts namma-prep's cache, trains two variants at once (one per T4).
+# Kaggle job rajkamalbhakat/namma-train: ~15 min per experiment. Mounts namma-prep's cache, trains two variants at once (one per T4).
 # To try something new, change VARIANTS below and re-run the same command. Logic: final/run.py MODE=train.
 import json, os, subprocess
 VARIANTS = [

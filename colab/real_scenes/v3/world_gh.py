@@ -1,6 +1,6 @@
 """NAMMA World v1 (Plan B) from GitHub Actions (.github/workflows/world.yml, settings in v3/WORLD.json): for each sample, one
 frame of a filmed scene (undistorted, K from SfM) + its real neighbouring frames (cameras relative to it, SfM units) + the SfM
-points it sees (for the metric scale) -> Kaggle dataset namma-world-in -> Kaggle job anasrazy/namma-world (final/world_job.py,
+points it sees (for the metric scale) -> Kaggle dataset namma-world-in -> Kaggle job rajkamalbhakat/namma-world (final/world_job.py,
 T4: MoGe-2 depth + SDXL inpainting drones) -> outputs -> hf://datasets/<user>/namma-v3-out/world/<time>/<sample>/; each
 sample's viewer published like the tours (links only in tour_url.txt files). One Kaggle job at a time."""
 import glob, json, os, shutil, subprocess, sys, time
@@ -23,7 +23,7 @@ if not cfg.get('n'): say('WORLD.json n = 0: nothing to do'); sys.exit(0)
 tok = os.environ.get('HF_TOKEN'); assert tok and os.environ.get('KAGGLE_API_TOKEN'), 'needs HF_TOKEN and KAGGLE_API_TOKEN secrets'
 from kaggle.api.kaggle_api_extended import KaggleApi                                       # the account is the token's own (a new
 _ka = KaggleApi(); _ka.authenticate(); KU = cfg.get('kaggle_user') or _ka.config_values['username']   # token = maybe a new account)
-say('Kaggle account:', 'anasrazy' if KU == 'anasrazy' else 'not anasrazy (a newer account; name kept out of the public log)')
+say('Kaggle account:', 'rajkamalbhakat' if KU == 'rajkamalbhakat' else 'not rajkamalbhakat (a newer account; name kept out of the public log)')
 KID = f'{KU}/namma-world'; DS = f'{KU}/namma-world-in'
 from huggingface_hub import HfApi, snapshot_download
 api = HfApi(token=tok); user = api.whoami()['name']; repo = f'{user}/namma-v3-out'; R = cfg['run']; dst = f'world/{STAMP}'

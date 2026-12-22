@@ -1,5 +1,5 @@
 import glob, json, os, shutil, subprocess, sys, time
-"""Kaggle job anasrazy/namma-world: NAMMA World v1 (Plan B), one photo -> a 360-degree 3D world by "drones" (final/world_v1.py,
+"""Kaggle job rajkamalbhakat/namma-world: NAMMA World v1 (Plan B), one photo -> a 360-degree 3D world by "drones" (final/world_v1.py,
 its loop tested on the CPU with a synthetic room first). Free T4s:
   depth     MoGe-2 ViT-L (Ruicheng/moge-2-vitl-normal, MIT): metric depth; the camera's field of view is given when known (the
             photo's K, every drone's 90-degree lens), estimated by MoGe for a plain photo

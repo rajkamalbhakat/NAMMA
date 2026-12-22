@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-all (2x T4, ~75 min): ONE command from a room video to a checked, levelled 3D model.
+# Kaggle job rajkamalbhakat/namma-all (2x T4, ~75 min): ONE command from a room video to a checked, levelled 3D model.
 #   1 video: a real room filmed handheld (default: Apple ARKitScenes raw iPad video, CC BY-NC-SA 4.0, no signup), or a video
 #     attached as a Kaggle dataset (SOURCE = 'kaggle');
 #   2 frames -> Depth Anything 3 depth on every frame -> SfM cameras (hloc) -> fused cloud -> gsplat build   (final/run.py prep)

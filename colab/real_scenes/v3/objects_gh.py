@@ -1,12 +1,12 @@
 """GitHub Actions side of the object layer (.github/workflows/objects.yml, settings in v3/OBJECTS.json).
 The run's model.ply + sparse/ (private HF results dataset) -> private Kaggle dataset namma-objects-in -> Kaggle job
-anasrazy/namma-objects (final/objects_job.py -> final/objects3d.py, with the run's frames dataset attached; the run's level matrix
+rajkamalbhakat/namma-objects (final/objects_job.py -> final/objects3d.py, with the run's frames dataset attached; the run's level matrix
 and metres-per-unit from its tour go in JOB_CFG) -> outputs -> hf://datasets/<user>/namma-v3-out/objects/<time>/,
 then two tours: the real model with object labels / click-to-select / search (link only in objects/<time>/tour_url.txt)
 and the object-tinted model (tour_tint_url.txt), + screenshots. Only one Kaggle GPU job at a time."""
 import glob, json, os, shutil, subprocess, sys, time
 V = os.path.dirname(os.path.abspath(__file__)); FIN = os.path.join(os.path.dirname(V), 'final'); sys.path.insert(0, V); sys.path.insert(0, FIN)
-cfg = json.load(open(f'{V}/OBJECTS.json')); KU = cfg.get('kaggle_user', 'anasrazy'); KID = f'{KU}/namma-objects'; DS = f'{KU}/namma-objects-in'
+cfg = json.load(open(f'{V}/OBJECTS.json')); KU = cfg.get('kaggle_user', 'rajkamalbhakat'); KID = f'{KU}/namma-objects'; DS = f'{KU}/namma-objects-in'
 OUT = os.path.abspath('out'); T0 = time.time(); STAMP = time.strftime('%Y%m%d-%H%M')
 run = lambda c: subprocess.run(c, shell=True, check=True, executable='/bin/bash')
 

@@ -1,11 +1,11 @@
 """GitHub Actions side of the FreeFix test (.github/workflows/freefix-test.yml, settings in v3/FREEFIX.json).
-Kaggle job anasrazy/namma-freefix (final/freefix_test.py) on the run's model.ply + cameras (Kaggle dataset namma-qwen-in, made by
+Kaggle job rajkamalbhakat/namma-freefix (final/freefix_test.py) on the run's model.ply + cameras (Kaggle dataset namma-qwen-in, made by
 qwen_gh.py for the same run) and the run's own frames -> outputs -> hf://datasets/<user>/namma-v3-out/freefix/<time>/, then the
 refined model is built into a tour exactly like the run's (make_tour.py, run's level, run's mesh for collision) and published
 (link only in freefix/<time>/tour_url.txt)."""
 import glob, json, os, shutil, subprocess, sys, time
 V = os.path.dirname(os.path.abspath(__file__)); FIN = os.path.join(os.path.dirname(V), 'final'); sys.path.insert(0, V); sys.path.insert(0, FIN)
-cfg = json.load(open(f'{V}/FREEFIX.json')); KU = cfg.get('kaggle_user', 'anasrazy'); KID = f'{KU}/namma-freefix'; DS = f'{KU}/namma-qwen-in'
+cfg = json.load(open(f'{V}/FREEFIX.json')); KU = cfg.get('kaggle_user', 'rajkamalbhakat'); KID = f'{KU}/namma-freefix'; DS = f'{KU}/namma-qwen-in'
 OUT = os.path.abspath('out'); T0 = time.time(); STAMP = time.strftime('%Y%m%d-%H%M')
 run = lambda c: subprocess.run(c, shell=True, check=True, executable='/bin/bash')
 

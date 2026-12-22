@@ -1,4 +1,4 @@
-# Kaggle job anasrazy/namma-v3 (2x T4; 1.3 h for a 2-min room, ~5 h for a house, never past Kaggle's 12 h: final/budget.py):
+# Kaggle job rajkamalbhakat/namma-v3 (2x T4; 1.3 h for a 2-min room, ~5 h for a house, never past Kaggle's 12 h: final/budget.py):
 # video in -> photoreal 3D model out, built only from the standard tools that
 # Polycam / Postshot / nerfstudio users get good rooms with. Our own trainer and repair layers are out of the default path.
 #   1 frames   video: frames follow the camera's motion (more in turns, fewer in pauses), the sharpest of each stretch
