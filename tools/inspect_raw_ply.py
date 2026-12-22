@@ -11,7 +11,7 @@ import numpy as np
 from huggingface_hub import HfApi, hf_hub_download
 from plyfile import PlyData
 
-REPO = "anasrazy/namma-panorama-out"
+REPO = "rajkamal2190/namma-panorama-out"
 JOB = "ggps-ftp-20261103-retry-ssim-05"
 OUT = Path("audit-output")
 OUT.mkdir(parents=True, exist_ok=True)

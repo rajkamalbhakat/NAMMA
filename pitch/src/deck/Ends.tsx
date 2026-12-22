@@ -3,7 +3,7 @@ import { Room } from './Room'
 import { asset } from '../asset'
 import { useTall } from './use'
 
-export const LIVE = import.meta.env.VITE_TOUR_URL || 'https://anasrazy-namma.static.hf.space/index.html#/explore'
+export const LIVE = import.meta.env.VITE_TOUR_URL || 'https://rajkamal2190-namma.static.hf.space/index.html#/explore'
 
 /* ---- the first slide: the room, the name and the team. The doors say who we are, not who says what ---- */
 const TEAM = [['Anas', 'Razy'], ['Farazuddin', 'Khan'], ['Raj Kamal', 'Bhakat'], ['Suryansh', 'Sinha']]

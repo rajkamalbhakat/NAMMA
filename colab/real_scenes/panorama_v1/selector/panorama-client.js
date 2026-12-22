@@ -7,11 +7,11 @@ import {
 } from "https://esm.sh/@huggingface/hub@2.17.10?bundle";
 import { Client as GradioClient } from "https://cdn.jsdelivr.net/npm/@gradio/client@2.7.2/dist/index.min.js";
 
-const INBOX = "anasrazy/namma-panorama-inbox";
-const OUTPUT = "anasrazy/namma-panorama-out";
+const INBOX = "rajkamal2190/namma-panorama-inbox";
+const OUTPUT = "rajkamal2190/namma-panorama-out";
 const GRADIO_SPACE = "BilalSardar/Google-Street-View-360-panorama-Image-Downloader";
 const GRADIO_ORIGIN = "https://bilalsardar-google-street-view-360-panorama-imag-ceccea6.hf.space";
-const TOUR_ORIGIN = "https://anasrazy-namma-tour.static.hf.space";
+const TOUR_ORIGIN = "https://rajkamal2190-namma-tour.static.hf.space";
 const HUB_REPO = { type: "dataset", name: INBOX };
 const OUTPUT_REPO = { type: "dataset", name: OUTPUT };
 const $ = (id) => document.getElementById(id);
@@ -220,7 +220,7 @@ async function authenticateAndResume() {
   if (!oauth || !oauth.accessToken) return;
   const profile = await whoAmI({ accessToken: oauth.accessToken });
   const username = profile && (profile.name || profile.username || profile.user && profile.user.name);
-  if (String(username || "").toLowerCase() !== "anasrazy") {
+  if (String(username || "").toLowerCase() !== "rajkamal2190") {
     throw new Error("Sign in with the Hugging Face account that owns NAMMA's private panorama inbox.");
   }
   accessToken = oauth.accessToken;
@@ -251,7 +251,7 @@ async function submitPanoramaJob(selection, settings = {}) {
 
   const profile = await whoAmI({ accessToken });
   const username = profile && (profile.name || profile.username || profile.user && profile.user.name);
-  if (String(username || "").toLowerCase() !== "anasrazy") {
+  if (String(username || "").toLowerCase() !== "rajkamal2190") {
     accessToken = null;
     oauthReady = false;
     throw new Error("Only the NAMMA Hugging Face owner account can submit to this private queue.");
@@ -331,7 +331,7 @@ async function submitPanoramaJob(selection, settings = {}) {
     manifest_path: jobRoot + "manifest.json",
     panorama_paths: remotePaths,
     output_dataset: OUTPUT,
-    tour_space: "anasrazy/namma-tour",
+    tour_space: "rajkamal2190/namma-tour",
     parameters: {
       steps: 30000,
       max_splats: 1500000,

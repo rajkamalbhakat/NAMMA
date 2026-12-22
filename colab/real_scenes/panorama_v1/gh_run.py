@@ -20,8 +20,8 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[2]
 T0 = time.time()
 OUT = Path("out")
-OUTPUT_DATASET = os.environ.get("PANORAMA_OUTPUT_DATASET", "anasrazy/namma-panorama-out")
-TOUR_SPACE = os.environ.get("PANORAMA_TOUR_SPACE", "anasrazy/namma-tour")
+OUTPUT_DATASET = os.environ.get("PANORAMA_OUTPUT_DATASET", "rajkamal2190/namma-panorama-out")
+TOUR_SPACE = os.environ.get("PANORAMA_TOUR_SPACE", "rajkamal2190/namma-tour")
 
 KAGGLE_CODE_FILES = (
     "prepare_panorama.py",

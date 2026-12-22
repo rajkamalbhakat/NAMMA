@@ -30,7 +30,7 @@ jobs:
           import os
           from huggingface_hub import HfApi, hf_hub_download
 
-          repo = "anasrazy/namma-tour"
+          repo = "rajkamal2190/namma-tour"
           path = "panorama/ggps-ftp-20261103-retry-ssim-05/index.html"
           token = os.environ.get("HF_TOKEN", "")
           if not token:

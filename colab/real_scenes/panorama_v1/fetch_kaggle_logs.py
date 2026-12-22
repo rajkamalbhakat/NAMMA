@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = Path("out")
-DEFAULT_OUTPUT_DATASET = "anasrazy/namma-panorama-out"
+DEFAULT_OUTPUT_DATASET = "rajkamal2190/namma-panorama-out"
 
 
 def main() -> int:

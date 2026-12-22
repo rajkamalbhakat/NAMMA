@@ -10,7 +10,7 @@ on:
       scene: {description: "DL3DV scene hash of the building's video", default: "d961728dc5b54ceb70018b4d433041737a51957ebe9f90747097b777c0879f73"}
       from_s: {description: "clip start (s)", default: "905"}
       to_s: {description: "clip end (s; past the end = to the end)", default: "1100"}
-      space: {description: "tour Space", default: "anasrazy1/namma-tour-2"}
+      space: {description: "tour Space", default: "rajkamal2190/namma-tour-2"}
       folder: {description: "tour folder", default: "20261213-1711-7388aa79b63131f1bc49"}
       name: {description: "room name", default: "Gym (room proof)"}
 jobs:

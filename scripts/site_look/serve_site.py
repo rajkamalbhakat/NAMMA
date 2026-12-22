@@ -6,7 +6,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 SITE = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else Path(__file__).resolve().parents[2] / 'site'
-LIVE = 'https://anasrazy-namma.static.hf.space/gallery.json'
+LIVE = 'https://rajkamal2190-namma.static.hf.space/gallery.json'
 
 
 class Page(SimpleHTTPRequestHandler):

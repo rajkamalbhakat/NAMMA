@@ -16,8 +16,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[2]
-INBOX = os.environ.get("PANORAMA_INBOX_DATASET", "anasrazy/namma-panorama-inbox")
-OUTPUT = os.environ.get("PANORAMA_OUTPUT_DATASET", "anasrazy/namma-panorama-out")
+INBOX = os.environ.get("PANORAMA_INBOX_DATASET", "rajkamal2190/namma-panorama-inbox")
+OUTPUT = os.environ.get("PANORAMA_OUTPUT_DATASET", "rajkamal2190/namma-panorama-out")
 ACTIVE = {"staging", "queued", "training", "publishing"}
 STALE_AFTER_SECONDS = 8 * 60 * 60
 

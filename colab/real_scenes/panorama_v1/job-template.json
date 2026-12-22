@@ -1,7 +1,7 @@
 {
   "job_id": "replace-with-unique-job-id",
   "pipeline": "panorama_v1",
-  "hf_dataset": "anasrazy/namma-panorama-inbox",
+  "hf_dataset": "rajkamal2190/namma-panorama-inbox",
   "bundle_path": "replace-with-job-id/bundle.zip",
   "parameters": {
     "steps": 30000,

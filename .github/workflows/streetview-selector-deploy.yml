@@ -53,7 +53,7 @@ jobs:
               raise SystemExit("Missing HF_TOKEN or HUGGINGFACE_WRITE_TOKEN repository secret.")
 
           api = HfApi(token=token)
-          repo_id = "anasrazy/namma-tour"
+          repo_id = "rajkamal2190/namma-tour"
           destination = "streetview-selector"
           api.upload_folder(
               folder_path="streetview-selector/site",
@@ -80,7 +80,7 @@ jobs:
           import time
           import urllib.request
 
-          url = "https://anasrazy-namma-tour.static.hf.space/streetview-selector/index.html"
+          url = "https://rajkamal2190-namma-tour.static.hf.space/streetview-selector/index.html"
           last_error = None
           for attempt in range(12):
               try:

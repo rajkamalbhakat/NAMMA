@@ -16,7 +16,7 @@ import re
 import tempfile
 from pathlib import Path
 
-SPACE = "anasrazy/namma-tour"
+SPACE = "rajkamal2190/namma-tour"
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CLIENT_SOURCE = Path(__file__).resolve().parent / "selector" / "panorama-client.js"
 FILES = (
@@ -177,8 +177,8 @@ def main() -> None:
     api = HfApi(token=token)
     identity = api.whoami()
     username = identity.get("name") or identity.get("user", {}).get("name")
-    if username != "anasrazy":
-        raise SystemExit(f"Refusing to deploy with Hugging Face account {username!r}; expected 'anasrazy'.")
+    if username != "rajkamal2190":
+        raise SystemExit(f"Refusing to deploy with Hugging Face account {username!r}; expected 'rajkamal2190'.")
 
     with tempfile.TemporaryDirectory(prefix="namma-panorama-selector-") as tmp:
         root = Path(snapshot_download(
@@ -229,7 +229,7 @@ def main() -> None:
         for name in FILES:
             print(" -", name)
         print("Space commit:", getattr(commit, "oid", str(commit)))
-        print("Open: https://anasrazy-namma-tour.static.hf.space/streetview-selector/")
+        print("Open: https://rajkamal2190-namma-tour.static.hf.space/streetview-selector/")
 
 if __name__ == "__main__":
     main()

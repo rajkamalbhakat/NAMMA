@@ -26,7 +26,7 @@ from pathlib import Path
 
 DEFAULT_REPO = "rajkamalbhakat/NAMMA"
 DEFAULT_BRANCH = "feature/streetview-panorama-3d"
-DEFAULT_INBOX = "anasrazy/namma-panorama-inbox"
+DEFAULT_INBOX = "rajkamal2190/namma-panorama-inbox"
 
 
 def build_bundle(source: Path, destination: Path, scene_name: str,

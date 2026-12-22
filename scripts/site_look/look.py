@@ -15,7 +15,7 @@ for u in list(urls):                     # URLS.txt line 'namma <run> [url file]
         if not os.environ.get('TOUR_RUN'): os.environ['TOUR_RUN'] = m.group(1); os.environ['TOUR_URL_NAME'] = m.group(2) or ''   # the caller's tour wins
 if os.environ.get('TOUR_RUN'):           # our own tour: link read from the private results dataset, never printed (public logs)
     from huggingface_hub import hf_hub_download
-    t = open(hf_hub_download('anasrazy/namma-v3-out', f"{os.environ['TOUR_RUN']}/{os.environ.get('TOUR_URL_NAME') or 'tour_url.txt'}", repo_type='dataset', token=os.environ['HF_TOKEN'])).read().strip()
+    t = open(hf_hub_download('rajkamal2190/namma-v3-out', f"{os.environ['TOUR_RUN']}/{os.environ.get('TOUR_URL_NAME') or 'tour_url.txt'}", repo_type='dataset', token=os.environ['HF_TOKEN'])).read().strip()
     SECRET = t.split('/')[-2]; urls = ['tour ' + t + '?webgl&q=low']   # q=low: half resolution, as every tour was drawn until 27 Nov (software WebGL here is slow at full size)
 hide = lambda x: x.replace(SECRET, '<folder>') if SECRET else x
 

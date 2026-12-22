@@ -22,9 +22,9 @@ HERE = Path(__file__).resolve().parent
 SOURCE_REPO = "Insta360-Research/GGPS"
 SOURCE_FILE = "datasets/FTP.zip"
 SOURCE_LICENSE = "CC-BY-NC-4.0"
-INBOX_REPO = "anasrazy/namma-panorama-inbox"
-OUTPUT_REPO = "anasrazy/namma-panorama-out"
-TOUR_SPACE = "anasrazy/namma-tour"
+INBOX_REPO = "rajkamal2190/namma-panorama-inbox"
+OUTPUT_REPO = "rajkamal2190/namma-panorama-out"
+TOUR_SPACE = "rajkamal2190/namma-tour"
 PANORAMA_COUNT = 40
 
 

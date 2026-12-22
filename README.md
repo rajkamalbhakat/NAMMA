@@ -24,7 +24,7 @@ Team Tron: Anas Razy ([@RazyAnas](https://github.com/RazyAnas)), Farazuddin Khan
 | Hall tour (its doors lead into the auditorium) | [Open](https://anasrazy1-namma-tour-3.static.hf.space/20261215-1911-4c26ef911c6c6d837237/index.html?showcollision=0) |
 | Switch room tour | [Open](https://anasrazy1-namma-tour.static.hf.space/20261211-1840-9517976a921baf7719ac/index.html) |
 | How to use, for visitors and admins | [docs/guide.pdf](docs/guide.pdf) |
-| Website · Presentation | [anasrazy-namma.static.hf.space](https://anasrazy-namma.static.hf.space) · [jarvis2801-namma-pitch.static.hf.space](https://jarvis2801-namma-pitch.static.hf.space/) |
+| Website · Presentation | [rajkamal2190-namma.static.hf.space](https://rajkamal2190-namma.static.hf.space) · [jarvis2801-namma-pitch.static.hf.space](https://jarvis2801-namma-pitch.static.hf.space/) |
 | Raw videos | [Hugging Face dataset](https://huggingface.co/datasets/anasrazy/namma-final-submission/tree/main/raw_videos) |
 | Android Capture app | [APK 1.0.23](https://github.com/RazyAnas/NAMMA/releases/download/app-v1.0.23/namma-capture-1.0.23.apk) |
 
@@ -144,7 +144,7 @@ python scripts/copy_tour.py anasrazy1/namma-tour-3 20261215-1911-4c26ef911c6c6d8
 python -m http.server 8000 --directory out/tour
 ```
 
-Reconstruct your own room: sign in on the [website](https://anasrazy-namma.static.hf.space) and upload the video. It runs on your own free Kaggle GPU and keeps the tour in your Hugging Face account. For the GitHub route, follow [`test/README.md`](test/README.md): set the `KAGGLE_API_TOKEN` and `HF_TOKEN` secrets, then push a run config whose `source` is your video. Pitch deck: `cd pitch && npm install && npm run dev`.
+Reconstruct your own room: sign in on the [website](https://rajkamal2190-namma.static.hf.space) and upload the video. It runs on your own free Kaggle GPU and keeps the tour in your Hugging Face account. For the GitHub route, follow [`test/README.md`](test/README.md): set the `KAGGLE_API_TOKEN` and `HF_TOKEN` secrets, then push a run config whose `source` is your video. Pitch deck: `cd pitch && npm install && npm run dev`.
 
 ## Built with
 

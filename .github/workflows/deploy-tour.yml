@@ -17,7 +17,7 @@ on:
       source_space:
         description: "Public Space the tour is copied from"
         required: true
-        default: "anasrazy/namma-tour-2"
+        default: "rajkamal2190/namma-tour-2"
       folder:
         description: "Tour folder in that Space"
         required: true
