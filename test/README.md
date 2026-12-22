@@ -46,7 +46,7 @@ The sample workflow calls the same GitHub runner and Kaggle training script as p
 ## 2. Requirements
 
 - Git and a terminal.
-- GitHub CLI (gh), signed in to an account that can push to RazyAnas/NAMMA and manage Actions secrets.
+- GitHub CLI (gh), signed in to an account that can push to rajkamalbhakat/NAMMA and manage Actions secrets.
 - Kaggle account with API access and available GPU quota.
 - Hugging Face account with a write access token.
 - GitHub Actions enabled for the repository.
@@ -58,7 +58,7 @@ Your local laptop does not need an NVIDIA GPU. The training kernel requests the 
 The current workflows listen to the branch below. Use it for this version of the repository.
 
 ~~~bash
-git clone --branch claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA.git
+git clone --branch claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA.git
 cd NAMMA
 ~~~
 
@@ -77,7 +77,7 @@ Authenticate and verify access:
 ~~~bash
 gh auth login
 gh auth status
-gh repo view RazyAnas/NAMMA
+gh repo view rajkamalbhakat/NAMMA
 ~~~
 
 ## 4. Configure credentials once, from the terminal
@@ -91,7 +91,7 @@ Create an API token at https://www.kaggle.com/settings/api. Save the token file 
 Add it to GitHub without printing its contents:
 
 ~~~bash
-gh secret set KAGGLE_API_TOKEN --repo RazyAnas/NAMMA < ~/.kaggle/access_token
+gh secret set KAGGLE_API_TOKEN --repo rajkamalbhakat/NAMMA < ~/.kaggle/access_token
 ~~~
 
 The current Kaggle CLI supports the KAGGLE_API_TOKEN environment variable and the ~/.kaggle/access_token file. The production runner reads KAGGLE_API_TOKEN from GitHub Actions.
@@ -103,7 +103,7 @@ Create a User Access Token with the write role at https://huggingface.co/setting
 Set it interactively:
 
 ~~~bash
-gh secret set HF_TOKEN --repo RazyAnas/NAMMA
+gh secret set HF_TOKEN --repo rajkamalbhakat/NAMMA
 ~~~
 
 Paste the token when prompted. Write access is needed to create/update the private namma-v3-out dataset and upload the output models and metrics.
@@ -111,7 +111,7 @@ Paste the token when prompted. Write access is needed to create/update the priva
 ### 4.3 Verify secret names
 
 ~~~bash
-gh secret list --repo RazyAnas/NAMMA
+gh secret list --repo rajkamalbhakat/NAMMA
 ~~~
 
 The workflow accepts these compatible names:
@@ -173,19 +173,19 @@ This workflow passes RUN_JSON=test/RUN.sample.json to gh_run.py. The production 
 List recent sample runs:
 
 ~~~bash
-gh run list --repo RazyAnas/NAMMA --workflow "NAMMA v3 sample reconstruction" --limit 5
+gh run list --repo rajkamalbhakat/NAMMA --workflow "NAMMA v3 sample reconstruction" --limit 5
 ~~~
 
 Watch a run, replacing RUN_ID with the ID printed above:
 
 ~~~bash
-gh run watch RUN_ID --repo RazyAnas/NAMMA
+gh run watch RUN_ID --repo rajkamalbhakat/NAMMA
 ~~~
 
 Read the full log after completion:
 
 ~~~bash
-gh run view RUN_ID --repo RazyAnas/NAMMA --log
+gh run view RUN_ID --repo rajkamalbhakat/NAMMA --log
 ~~~
 
 The log reports dataset staging, Kaggle kernel push/status, number of extracted and registered frames, GPU detection, training variants, output collection and Hugging Face upload.

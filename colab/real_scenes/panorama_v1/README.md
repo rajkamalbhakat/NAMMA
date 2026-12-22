@@ -19,7 +19,7 @@ python colab/real_scenes/panorama_v1/submit_job.py \
   --branch feature/streetview-panorama-3d
 ```
 
-Then run **NAMMA Panorama to 3D** from the [Actions workflow](https://github.com/RazyAnas/NAMMA/actions/workflows/namma-panorama.yml), choosing `feature/streetview-panorama-3d` and the newly created `colab/real_scenes/panorama_v1/jobs/<job_id>.json`. Leave `reuse_kernel` blank for a new training run. The workflow uses the configured backup Kaggle credential directly; never paste a token into a job manifest or command.
+Then run **NAMMA Panorama to 3D** from the [Actions workflow](https://github.com/rajkamalbhakat/NAMMA/actions/workflows/namma-panorama.yml), choosing `feature/streetview-panorama-3d` and the newly created `colab/real_scenes/panorama_v1/jobs/<job_id>.json`. Leave `reuse_kernel` blank for a new training run. The workflow uses the configured backup Kaggle credential directly; never paste a token into a job manifest or command.
 
 If training has already completed but publishing failed, dispatch the same workflow with the same `job_file` and set `reuse_kernel` to the completed Kaggle `owner/kernel-slug`. It downloads and publishes that model without training again.
 

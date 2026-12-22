@@ -61,7 +61,7 @@ def test_index_loads_only_local_files():
         assert (SITE / url.split('#')[0].split('?')[0]).is_file(), f'<{tag}> {url}: file missing'
     assert not p.inline, f'inline script, style or on* attribute in index.html: {p.inline} (blocked by the page policy)'
     for href in p.links:                                         # links for people: in-page routes, or the project's own repository
-        assert href.startswith('#') or href.startswith('https://github.com/RazyAnas/NAMMA'), href
+        assert href.startswith('#') or href.startswith('https://github.com/rajkamalbhakat/NAMMA'), href
 
 
 def test_page_policy():

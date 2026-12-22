@@ -761,7 +761,7 @@ test('bootScript sets the job\'s settings and never prints them', () => {
   assert.ok(prints.length >= 1);
   for (const l of prints) assert.ok(!l.includes(TOKEN) && !/environ|HF_TOKEN|head\b|_SETTINGS/.test(l), `a print could show a secret: ${l}`);
   assert.ok(!/print\s*\(\s*os\.environ|pprint|env\b\s*\)/.test(src));
-  assert.match(src, /git', 'clone', '-q', '--depth', '1', '-b', os\.environ\['NAMMA_REF'\], 'https:\/\/github\.com\/RazyAnas\/NAMMA', _REPO/);
+  assert.match(src, /git', 'clone', '-q', '--depth', '1', '-b', os\.environ\['NAMMA_REF'\], 'https:\/\/github\.com\/rajkamalbhakat\/NAMMA', _REPO/);
   assert.match(src, /_REPO = '\/kaggle\/working\/NAMMA'/);
   assert.match(src, /colab\/real_scenes\/v3\/run\.py/);
   assert.equal(JSON.parse(JSON.parse(/json\.loads\((".*")\)\)/.exec(boot({ ref: 'main', preset: 'quality' }))[1])).FAST_STEPS, '28000');
@@ -847,7 +847,7 @@ test('the notebook compiles as Python', { skip: !hasPython && 'python3 is not in
 test('the notebook writes status failed when the clone fails', { skip: !hasPython && 'python3 is not installed' }, () => {
   const r = runBoot('clone-fails');
   assert.equal(r.err, 'CalledProcessError');
-  assert.deepEqual(r.calls[0].slice(0, 2), ['git', ['git', 'clone', '-q', '--depth', '1', '-b', 'round3/finale', 'https://github.com/RazyAnas/NAMMA', '/kaggle/working/NAMMA']]);
+  assert.deepEqual(r.calls[0].slice(0, 2), ['git', ['git', 'clone', '-q', '--depth', '1', '-b', 'round3/finale', 'https://github.com/rajkamalbhakat/NAMMA', '/kaggle/working/NAMMA']]);
   assert.equal(r.calls[0][2].check, true);
   assert.equal(r.calls[0][2].shell, undefined);
   assert.equal(r.written.length, 1);

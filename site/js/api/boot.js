@@ -3,9 +3,9 @@
 // in os.environ before run.py's first line). What run.py must do with SITE_JOB=1 is listed in site/api.md.
 // The script never prints its settings, and it writes status.json 'failed' with a short reason when the clone or the run raises.
 
-/** The branch whose pipeline a job runs: the same one as the Capture app's (16 Dec; before that the 27 Nov branch claude/fast-train). */
+/** The branch whose pipeline a job runs: the same one as the Capture app's. */
 export const DEFAULT_REF = 'round3/finale';
-export const GITHUB_REPO = 'https://github.com/RazyAnas/NAMMA';
+export const GITHUB_REPO = 'https://github.com/rajkamalbhakat/NAMMA';
 
 /** Settings per preset: a copy of colab/real_scenes/v3/PIPELINE.json presets.<name>.env, with its runner_env (here the tour is
  *  built in the notebook, not on a GitHub runner) (tests/browser/site_api.test.mjs

@@ -2,7 +2,7 @@
 # Live dashboard on http://localhost:8765 . Usage: bash watch.sh   (Ctrl-C to stop). Needs the kaggle CLI already set up.
 # Plan/progress comes from GitHub (updated by Claude with each push); job status comes from your own kaggle CLI every 60 s.
 D=~/NAMMA/dash; mkdir -p $D; cd $D
-B=https://raw.githubusercontent.com/RazyAnas/NAMMA/claude/wonderful-cori-i3fn41/dash
+B=https://raw.githubusercontent.com/rajkamalbhakat/NAMMA/claude/wonderful-cori-i3fn41/dash
 curl -fsSo index.html $B/index.html
 JOBS="anasrazy/namma-ibr anasrazy/namma-train anasrazy/namma-prep anasrazy/namma-resfm"
 python3 -m http.server 8765 --bind 127.0.0.1 >/dev/null 2>&1 & SRV=$!; trap "kill $SRV" EXIT

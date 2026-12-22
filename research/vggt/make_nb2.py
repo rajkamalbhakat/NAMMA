@@ -1,7 +1,7 @@
 # Builds VGGT_anchor_test.ipynb: VGGT-1B depth anchored to OUR SfM sparse points (no ground truth), the realistic
 # way it would feed boot points. Prints one JSON line between RESULT markers.
 import json
-R = 'https://raw.githubusercontent.com/RazyAnas/NAMMA/claude/project-thread-gxgkd9/research/vggt/'
+R = 'https://raw.githubusercontent.com/rajkamalbhakat/NAMMA/claude/project-thread-gxgkd9/research/vggt/'
 cells = []
 md = lambda s: cells.append(dict(cell_type='markdown', metadata={}, source=s))
 code = lambda s: cells.append(dict(cell_type='code', metadata={}, execution_count=None, outputs=[], source=s))

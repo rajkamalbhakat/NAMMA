@@ -22,7 +22,7 @@ code(f"""#@title 3. Code, libraries, OpenSplat (CUDA) with the NAMMA patch (abou
 %%bash
 set -e
 cd /content
-rm -rf NAMMA && git clone -q --depth 1 -b {BR} https://github.com/RazyAnas/NAMMA
+rm -rf NAMMA && git clone -q --depth 1 -b {BR} https://github.com/rajkamalbhakat/NAMMA
 pip -q install pycolmap==4.2.1 onnxruntime plyfile scikit-image > /tmp/pip.log 2>&1 || (tail -20 /tmp/pip.log; exit 1)
 apt-get -qq update > /dev/null && apt-get -qq install -y libopencv-dev > /dev/null
 mkdir -p models && [ -f models/depth_anything_v2_vits.onnx ] || wget -q -O models/depth_anything_v2_vits.onnx https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx

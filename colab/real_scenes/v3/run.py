@@ -94,7 +94,7 @@ if _pack:                                                                       
     import tarfile; os.makedirs(f'{W}/repo', exist_ok=True)
     with tarfile.open(_pack, 'r:*') as _t: _t.extractall(f'{W}/repo')
     say('code from the code pack:', _pack[len(INP):])
-else: sh(f'git clone -q --depth 1 -b {REF} https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+else: sh(f'git clone -q --depth 1 -b {REF} https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 F = f'{W}/repo/colab/real_scenes/final'; sys.path.insert(0, F)
 import budget
 CLK = budget.Clock(T0, path=f'{O}/budget.json'); say(f'session budget: done by {CLK.deadline_h:.2f} h (Kaggle stops at {budget.HARD_H:.0f} h)')

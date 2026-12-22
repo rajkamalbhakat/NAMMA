@@ -133,7 +133,7 @@ flowchart TB
 Tests, with Node 18+ and nothing to install:
 
 ```bash
-git clone https://github.com/RazyAnas/NAMMA.git && cd NAMMA
+git clone https://github.com/rajkamalbhakat/NAMMA.git && cd NAMMA
 node --test tests/browser/poi_e2e.mjs tests/browser/agent_worker.test.mjs tests/browser/site_api.test.mjs
 ```
 

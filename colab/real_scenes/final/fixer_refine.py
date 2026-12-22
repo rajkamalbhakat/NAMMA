@@ -24,7 +24,7 @@ def sh(c, check=False):
 def save(): REP['minutes'] = round((time.time() - T0) / 60, 1); json.dump(REP, open(f'{O}/refine_report.json', 'w'), indent=1)
 
 try:
-    sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+    sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
     F = f'{W}/repo/colab/real_scenes/final'; sys.path.insert(0, F); EX = f'{W}/gsplat/examples'
     sh(f'git clone -q --depth 1 -b v1.5.3 https://github.com/nerfstudio-project/gsplat {W}/gsplat && touch {EX}/datasets/__init__.py; '
        f'echo "torch==$(python -c "import torch; print(torch.__version__)")" > {W}/pin.txt; pip install -q -c {W}/pin.txt ninja gsplat==1.5.3 plyfile imageio; '

@@ -6,7 +6,7 @@ T0 = time.time(); W = '/kaggle/temp/resfm'; O = '/kaggle/working'; os.makedirs(W
 def sh(c, check=True):
     print(f'\n[{time.time()-T0:5.0f}s] $ {c[:150]}', flush=True); r = subprocess.call(c, shell=True, executable='/bin/bash')
     if check and r: raise SystemExit(f'failed: {c[:100]}')
-sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo')
+sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo')
 F = f'{W}/repo/colab/real_scenes/final'; sys.path.insert(0, F)
 old = os.path.dirname(glob.glob('/kaggle/input/**/cache/da3_sfm.npz', recursive=True)[0]); print('old cache', old, flush=True)
 E_ = f'{W}/sfmenv/bin/python'; P = f'--python {E_}'

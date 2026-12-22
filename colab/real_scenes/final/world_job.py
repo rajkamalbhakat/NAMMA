@@ -29,7 +29,7 @@ def save(): json.dump(REP, open(f'{O}/world_report.json', 'w'), indent=1)
 
 
 if not LOCAL:
-    sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+    sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
     sh('pip uninstall -y -q torchao; pip install -q open3d trimesh peft diffusers transformers accelerate 2>&1 | tail -3', check=True)
     sh('pip install -q --no-deps "git+https://github.com/microsoft/MoGe.git@0744441" && '
        'pip install -q "git+https://github.com/EasternJournalist/utils3d.git@3fab839f0be9931dac7c8488eb0e1600c236e183"', check=True)

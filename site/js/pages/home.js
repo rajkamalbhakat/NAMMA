@@ -149,5 +149,5 @@ export function renderPrivacy() {
     h('h1', { class: 'title title--page' }, h('span', null, 'Privacy'), h('span', { class: 'title__dim' }, 'in plain words')),
     h('dl', { class: 'facts' }, rows.map(([k, v]) => [h('dt', null, k), h('dd', null, v)])),
     h('p', { class: 'muted' }, 'The code of this site is open: ',
-      extLink('https://github.com/RazyAnas/NAMMA', null, 'github.com/RazyAnas/NAMMA'), '.'));
+      extLink('https://github.com/rajkamalbhakat/NAMMA', null, 'github.com/rajkamalbhakat/NAMMA'), '.'));
 }

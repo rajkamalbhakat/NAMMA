@@ -30,7 +30,7 @@ def say(*a): print(f'[{time.time()-T0:5.0f}s]', *a, flush=True)
 
 def save_report(): json.dump(REP, open(f'{O}/qwen_report.json', 'w'), indent=1)
 
-sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 F = f'{W}/repo/colab/real_scenes/final'; sys.path.insert(0, F); EX = f'{W}/gsplat/examples'
 sh('ls /kaggle/input /kaggle/input/* | head -30; nvidia-smi --query-gpu=name,memory.total --format=csv; df -h /kaggle/temp | tail -1; free -g | head -2')
 sh(f'git clone -q --depth 1 -b v1.5.3 https://github.com/nerfstudio-project/gsplat {W}/gsplat && touch {EX}/datasets/__init__.py; '

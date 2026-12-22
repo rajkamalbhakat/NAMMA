@@ -24,7 +24,7 @@ def sh(c, check=False):
 def say(*a): print(f'[{time.time()-T0:5.0f}s]', *a, flush=True)
 def save_report(): json.dump(REP, open(f'{O}/freefix_report.json', 'w'), indent=1)
 
-sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 sh(f'git clone -q --depth 1 https://github.com/hyzhou404/FreeFix {W}/freefix', check=True)
 sch = f'{W}/freefix/ours/schedulers/euler_discrete_scheduler.py'; src = open(sch).read()          # upstream leaves a debugger
 src = src.replace("            import ipdb; ipdb.set_trace()\n", "")                         # stop in the guide-only branch

@@ -13,7 +13,7 @@ def sh(c, check=False):
 
 def say(*a): print(f'[{time.time()-T0:5.0f}s]', *a, flush=True)
 
-sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 F = f'{W}/repo/colab/real_scenes/final'; EX = f'{W}/gsplat/examples'; sys.path.insert(0, F)
 sh(f'git clone -q --depth 1 -b v1.5.3 https://github.com/nerfstudio-project/gsplat {W}/gsplat && touch {EX}/datasets/__init__.py; '
    f'echo "torch==$(python -c "import torch; print(torch.__version__)")" > {W}/pin.txt; '

@@ -24,7 +24,7 @@ if MODE not in ('train', 'ffgs'):
     VIDEO = os.environ.get('VIDEO') or _v[0]; print('VIDEO', VIDEO)
 NFRAMES = int(os.environ.get('NFRAMES', 600))      # ~2.7 per second of video: density is the lever (lobby: 6/s -> 26.9 dB)
 DA3_EVERY = int(os.environ.get('DA3_EVERY', 3))    # dense depth for every 3rd frame (200 frames, ~12 min); SfM uses all
-if not os.path.exists(f'{W}/repo'): sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+if not os.path.exists(f'{W}/repo'): sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 GSPLAT = 'gsplat==1.5.3'   # pinned: the cached CUDA build must match the installed sources
 sys.path.insert(0, f'{W}/repo/colab/real_scenes/final')
 

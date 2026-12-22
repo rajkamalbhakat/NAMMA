@@ -13,7 +13,7 @@ started again. `.github/workflows/stage-videos.yml` then checks every piece, mov
 Needs: gh (logged in); for the iPhone, pymobiledevice3 (pip)."""
 import asyncio, hashlib, json, os, shutil, subprocess, sys, tempfile, threading, time
 
-REPO = os.environ.get('VENUE_REPO', 'RazyAnas/NAMMA')
+REPO = os.environ.get('VENUE_REPO', 'rajkamalbhakat/NAMMA')
 PIECE = int(float(os.environ.get('VENUE_PIECE', 1.9e9)))          # GitHub release files must stay under 2 GiB
 READ = 4 << 20; UPLOADS = int(os.environ.get('VENUE_UPLOADS', 2))  # pieces going up at once
 TMP = os.environ.get('VENUE_TMP') or tempfile.gettempdir()

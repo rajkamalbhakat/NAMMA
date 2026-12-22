@@ -706,7 +706,7 @@ if (admin) {
   // in one commit; a file with the job id only (no links, no tokens) is committed to the repository, which starts
   // .github/workflows/fix.yml (v3/fix_inbox.py): only the spot is retrained and published as a NEW copy of this tour. Its
   // progress is read back from the job's status.json here.
-  const FIX_GH = { repo: 'RazyAnas/NAMMA', branch: 'round3/finale', dir: 'colab/real_scenes/v3/fixes' }, FIXKEY = 'nammaFixJobs:' + folder;
+  const FIX_GH = { repo: 'rajkamalbhakat/NAMMA', branch: 'round3/finale', dir: 'colab/real_scenes/v3/fixes' }, FIXKEY = 'nammaFixJobs:' + folder;
   let fixJobs = {}; try { fixJobs = JSON.parse(store.get(FIXKEY) || '{}') || {}; } catch (e) {}
   const saveJobs = () => store.set(FIXKEY, JSON.stringify(fixJobs));
   let gh = store.get('nammaGh') || ''; const ghL = $('nm-aghl'), ghI = $('nm-agh');

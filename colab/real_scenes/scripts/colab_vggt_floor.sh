@@ -4,7 +4,7 @@
 # usage: bash colab_vggt_floor.sh "phone_sfm lobby_ref"   (from the cloned NAMMA repo)
 R=$(cd $(dirname $0)/..; pwd); SCENES=${1:-"phone_sfm lobby_ref"}; cd /content
 pip -q install git+https://github.com/facebookresearch/vggt.git open3d trimesh pycolmap pydantic-settings imageio-ffmpeg plyfile > /tmp/pip_vggt.log 2>&1
-[ -d /content/namma_app ] || git clone -q --depth 1 -b claude/project-thread-pd8o1z https://github.com/RazyAnas/NAMMA /content/namma_app
+[ -d /content/namma_app ] || git clone -q --depth 1 -b claude/project-thread-pd8o1z https://github.com/rajkamalbhakat/NAMMA /content/namma_app
 mkdir -p /content/vggt_floors
 for s in $SCENES; do
   f=phone_frames; [ $s = lobby_ref ] && f=lobby_frames; W=/content/vwork/$s

@@ -26,7 +26,7 @@ Film a room with your phone and get a 3D tour you can walk through in the browse
 Signing in asks for permission to read, write and manage your own repositories (to create the NAMMA datasets and tour Space in
 your account) and to open a pull request for you (only when you submit a tour to the public list).
 
-Source code: https://github.com/RazyAnas/NAMMA
+Source code: https://github.com/rajkamalbhakat/NAMMA
 
 This folder is deployed by `scripts/site_deploy.py`, which also writes `gallery.json` from `gallery.src.json`.
 

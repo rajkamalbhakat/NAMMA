@@ -14,7 +14,7 @@ T0 = time.time(); W = '/kaggle/temp/all'; O = '/kaggle/working'; os.makedirs(W, 
 def sh(c, check=False, env=None):
     print(f'\n[{time.time()-T0:5.0f}s] $ {c[:160]}', flush=True); r = subprocess.call(c, shell=True, executable='/bin/bash', env=env)
     if check and r: raise RuntimeError(f'failed: {c[:100]}')
-sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', check=True)
+sh(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', check=True)
 F = f'{W}/repo/colab/real_scenes/final'; sys.path.insert(0, F)
 
 # 1 video

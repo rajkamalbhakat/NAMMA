@@ -2,7 +2,7 @@
 
 Required environment variables:
   HF_TOKEN       write token for the private panorama inbox dataset
-  GITHUB_TOKEN   fine-grained PAT with Contents: read/write for RazyAnas/NAMMA
+  GITHUB_TOKEN   fine-grained PAT with Contents: read/write for rajkamalbhakat/NAMMA
 
 A folder with manifest.json is uploaded as-is. Otherwise, --selection-json can
 pair downloaded <pano_id>.jpg files with the selector's GPS metadata. Without
@@ -24,7 +24,7 @@ import uuid
 import zipfile
 from pathlib import Path
 
-DEFAULT_REPO = "RazyAnas/NAMMA"
+DEFAULT_REPO = "rajkamalbhakat/NAMMA"
 DEFAULT_BRANCH = "feature/streetview-panorama-3d"
 DEFAULT_INBOX = "anasrazy/namma-panorama-inbox"
 

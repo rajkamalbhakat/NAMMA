@@ -3,7 +3,7 @@
 # Outputs: /kaggle/working/dense/da3_sfm.npz (for later jobs) and /kaggle/working/viewer (download only this + the log).
 import glob, os, subprocess, sys
 W = '/kaggle/temp/dense'; os.makedirs(W, exist_ok=True)
-subprocess.run(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', shell=True, check=True)
+subprocess.run(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', shell=True, check=True)
 hits = glob.glob('/kaggle/input/**/cache/da3_sfm.npz', recursive=True); assert hits, 'no namma-prep cache attached'
 cache = os.path.dirname(hits[0]); F = f'{W}/repo/colab/real_scenes/final'; print('cache', cache, flush=True)
 r = subprocess.call([sys.executable, 'densify.py', cache, 'good_frames.json', f'{W}/d'], cwd=F)

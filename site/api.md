@@ -167,7 +167,7 @@ first 2 minutes after the push, when Kaggle can still show the previous version'
    `TOUR_SPACE=<user>/namma-tour`, `SITE_JOB=1`, `HF_TOKEN`, and the preset's variables (`PRESETS`, a copy of
    `v3/PIPELINE.json` presets `fast`, `quality` and `final`, with their `runner_env`; the test fails when they differ). The page's
    "Quality" sends `final`, the app's default;
-2. `git clone --depth 1 -b <ref> https://github.com/RazyAnas/NAMMA /kaggle/working/NAMMA`, reads
+2. `git clone --depth 1 -b <ref> https://github.com/rajkamalbhakat/NAMMA /kaggle/working/NAMMA`, reads
    `colab/real_scenes/v3/run.py` from it, deletes the clone (`/kaggle/working` is uploaded as the job's result) and runs the
    source as `__main__`, as if `run.py` had been pushed with the settings in front (`gh_run.py`);
 3. never prints its settings; when the clone or the run raises (also `SystemExit` with a message), writes `status.json`

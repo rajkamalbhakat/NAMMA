@@ -4,7 +4,7 @@
 # distance from the walked path (one pass vs all aligned passes). Logic: final/fill_holes.py. Output: /kaggle/working/fill.
 import glob, os, subprocess, sys
 W = '/kaggle/temp/fill'; os.makedirs(W, exist_ok=True)
-subprocess.run(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/RazyAnas/NAMMA {W}/repo', shell=True, check=True)
+subprocess.run(f'git clone -q --depth 1 -b claude/wonderful-cori-i3fn41 https://github.com/rajkamalbhakat/NAMMA {W}/repo', shell=True, check=True)
 F = f'{W}/repo/colab/real_scenes/final'
 cache = os.path.dirname(glob.glob('/kaggle/input/**/cache/da3_sfm.npz', recursive=True)[0])
 S = f'{W}/src'; os.makedirs(S, exist_ok=True); os.symlink(f'{cache}/frames', f'{S}/frames')
